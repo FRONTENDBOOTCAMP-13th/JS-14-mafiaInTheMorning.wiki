@@ -63,4 +63,4 @@
 
 ### 💎 [컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-### 🧪 [QA]()
+### 🧪 [QA](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-QA)
