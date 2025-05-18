@@ -36,4 +36,18 @@
 ## ☄️ 개발자 메뉴얼
 🗓️ Planning
 
-💎 [개발자 매뉴얼 | 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|----|----|----|----|----|----|----|
+|    |    |    |    |  1 |  2 |  3 |
+|  4 |  5 |  6 |  7 |  8 |[9](https://example.com)| [10](https://example.com)|
+| [11](https://example.com) | [12](https://example.com) | [13](https://example.com) | [14](https://example.com) | [15](https://example.com) | [16](https://example.com) | [17](https://example.com) |
+| [18](https://example.com) | [19](https://example.com) | [20](https://example.com) | [21](https://example.com) | [22](https://example.com) | [23](https://example.com) | 24 |
+| 25 | 26 | 27 | 28 | 29 | 30 | 31 |
+
+- **[9일](https://calendar.google.com)** : 프로젝트 시작, 기획, 피그마 제작
+- **[13일](https://calendar.google.com)** : 메인 기능 개발, UI 제작
+- **[20일](https://calendar.google.com)** : 1차 배포
+- **[22일](https://calendar.google.com)** : 2차 배포, 발표 준비
+- **[23일](https://calendar.google.com)** : 프로젝트 발표
+
+### 💎 [개발자 매뉴얼 | 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
