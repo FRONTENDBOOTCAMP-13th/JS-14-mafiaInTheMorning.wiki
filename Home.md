@@ -1,20 +1,22 @@
 # 💫Mafia In The Morning Wiki
 
 ## 🚀 프로젝트 소개
+프로젝트 : 채팅형 마피아 게임
+
 
 ## 🧑🏼‍🚀 팀 소개
 <div align="center">
 
 | **홍예린<br>조장** | **이도울<br>PL** | **김진섭<br>팀원** | **김혜민<br>팀원** |
 |--------|--------|--------|--------|
-|![IMG_6811](https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78)  |![IMG_6811](https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78) |![IMG_6811](https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78)  | ![image](https://github.com/user-attachments/assets/1c2ec3f1-59f3-498d-b310-cd95966e2aea) |
-| [@hhongye](https://github.com/hhongye)  | [@dooollee](https://github.com/dooollee) | [@Jinseob92](https://github.com/Jinseob92) | [@minixzip](https://github.com/minixzip) |
+| <img src="https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78" width="200px"/> |<img src="https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78" width="200px"/> | <img src="https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78" width="200px"/> |  <img src="https://github.com/user-attachments/assets/1c2ec3f1-59f3-498d-b310-cd95966e2aea" width="200px"/> |
+| <p align="center">[@hhongye](https://github.com/hhongye)</p> | <p align="center">[@dooollee](https://github.com/dooollee)</p> | <p align="center">[@Jinseob92](https://github.com/Jinseob92)</p> | <p align="center">[@minixzip](https://github.com/minixzip)</p> |
 
 </div>
 
 
 ## 🛸 링크
-[피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
+### [피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
 
 ## ⚙️ 기술 스택 / 개발 환경
 |        분류        |                                                                                                                                                                                                                                                                                                                                                                                       종류                                                                                                                                                                                                                                                                                                                                                                                        |
@@ -59,4 +61,6 @@
 - **[22일](https://calendar.google.com)** : 2차 배포, 발표 준비
 - **[23일](https://calendar.google.com)** : 프로젝트 발표
 
-### 💎 [개발자 매뉴얼 | 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+### 💎 [컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+### 🧪 [QA]()
