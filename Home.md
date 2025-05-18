@@ -3,6 +3,15 @@
 ## 🚀 프로젝트 소개
 
 ## 🧑🏼‍🚀 팀 소개
+<div align="center">
+
+| **홍예린<br>조장** | **이도울<br>PL** | **김진섭<br>팀원** | **김혜민<br>팀원** |
+|--------|--------|--------|--------|
+|  |  |  |  |
+| [@hhongye](https://github.com/hhongye)  | [@dooollee](https://github.com/dooollee) | [@Jinseob92](https://github.com/Jinseob92) | [@minixzip](https://github.com/minixzip) |
+
+</div>
+
 
 ## 🛸 링크
 [피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
