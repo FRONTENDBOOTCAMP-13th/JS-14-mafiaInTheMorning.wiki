@@ -7,7 +7,7 @@
 
 | **홍예린<br>조장** | **이도울<br>PL** | **김진섭<br>팀원** | **김혜민<br>팀원** |
 |--------|--------|--------|--------|
-|  |  |  |  |
+|![IMG_6811](https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78)  |![IMG_6811](https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78) |![IMG_6811](https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78)  | ![image](https://github.com/user-attachments/assets/1c2ec3f1-59f3-498d-b310-cd95966e2aea) |
 | [@hhongye](https://github.com/hhongye)  | [@dooollee](https://github.com/dooollee) | [@Jinseob92](https://github.com/Jinseob92) | [@minixzip](https://github.com/minixzip) |
 
 </div>
