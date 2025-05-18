@@ -1,14 +1,24 @@
 # 💫Mafia In The Morning Wiki
 
-### 프로젝트 소개
+## 🚀 프로젝트 소개
 
-### 팀 소개
+## 🧑🏼‍🚀 팀 소개
 
-🎀 [피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
+## 🛸 링크
+[피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
 
-***
+## ⚙️ 기술 스택 / 개발 환경
+|        분류        |                                                                                                                                                                                                                                                                                                                                                                                       종류                                                                                                                                                                                                                                                                                                                                                                                        |
+| :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|   **기술 스택**    | <img src="https://img.shields.io/badge/HTML-daffff?style=fot-the-badge&logo=HTML5&logoColor=E34F26"/> <img src="https://img.shields.io/badge/CSS-daffff?style=fot-the-badge&logo=CSS3&logoColor=1572B6"/> <img src="https://img.shields.io/badge/TailwindCSS-daffff?style=fot-the-badge&logo=TailwindCSS&logoColor=06B6D4"/> <img src="https://img.shields.io/badge/JavaScript-daffff?style=fot-the-badge&logo=JavaScript&logoColor=F7DF1E"/> <img src="https://img.shields.io/badge/TypeScript-daffff?style=fot-the-badge&logo=TypeScript&logoColor=3178C6"/>
+|     **UI/UX**      |                                                                                                                                                                                                                                                                                                                             <img src="https://img.shields.io/badge/Figma-DAFFFF?style=fot-the-badge&logo=Figma&logoColor=F24E1E"/>                                                                                                                                                                                                                                                                                                                             |
+| **소스 코드 관리** |                                                                                                                                                                                                                                                                                                                            <img src="https://img.shields.io/badge/GitHub-DAFFFF?style=fot-the-badge&logo=GitHub&logoColor=181717"/>                                                                                                                                                                                                                                                                                                                            |
+|  **커뮤니케이션**  |                                                                                                                                                                                             <img src="https://img.shields.io/badge/Discord-DAFFFF?style=fot-the-badge&logo=Discord&logoColor=5865F2"/> <img src="https://img.shields.io/badge/Notion-DAFFFF?style=fot-the-badge&logo=Notion&logoColor=000000"/>                                                                                                                                                                                        |
+|      **배포**      |                                                                                                                                                                                                                                                                                                                           <img src="https://img.shields.io/badge/Netlify-DAFFFF?style=fot-the-badge&logo=Netlify&logoColor=00C7B7"/>                                                                                                                                                                                                                                                                                                                           |
 
-### 기능
+
+
+## 🔭 기능
 * 게임 시작 : 마피아 게임의 시작 페이지 입니다. start 버튼을 통해 게임을 시작합니다.
 
 * 서버 선택 페이지 : 게임 시작 버튼을 누르면 서버를 선택할 수 있습니다.
@@ -21,9 +31,9 @@
 
 * 게임 종료 페이지 : 우승자의 프로필이 나타납니다.
 
-***
 
-### 개발자 메뉴얼
+
+## ☄️ 개발자 메뉴얼
 🗓️ Planning
 
 💎 [개발자 매뉴얼 | 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
