@@ -4,7 +4,7 @@
 
 ### 팀 소개
 
-🍬[피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
+🎀 [피그마](https://www.figma.com/design/u8MAiRzFja1526rXYvf6xA/mafia-inthemorning---%EB%A9%8B%EC%82%ACJS%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=4vWQ5W3IPgj2QAX1-0)
 
 ***
 
