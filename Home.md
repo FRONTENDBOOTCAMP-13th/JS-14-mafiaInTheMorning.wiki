@@ -12,7 +12,7 @@
 
 | **홍예린<br>조장** | **이도울<br>팀원** | **김진섭<br>팀원** | **김혜민<br>팀원** |
 |--------|--------|--------|--------|
-| <img src="https://github.com/user-attachments/assets/1ed650ed-a570-4e4a-a521-0d68d4e3bc78" width="200px"/> | <img src="https://github.com/user-attachments/assets/656bfe32-25e4-49b1-9e9b-3500f8f8a9c3" width="200px"/>  | <img src="https://github.com/user-attachments/assets/9c3dd507-df8a-4b06-9a0a-20e7c287549d" width="200px"/> |  <img src="https://github.com/user-attachments/assets/1c2ec3f1-59f3-498d-b310-cd95966e2aea" width="200px"/> |
+| <img src="https://github.com/user-attachments/assets/b8e5887c-cfe5-4466-9a14-c235fc4322df" width="200px"/> | <img src="https://github.com/user-attachments/assets/f73b4a44-69b5-48f1-9fd3-b8ccd7f089cc" width="200px"/> |  <img src="https://github.com/user-attachments/assets/41b5ab9d-51fe-4045-bca6-c4eaca6f4b5a" width="200px"/> |  <img src="https://github.com/user-attachments/assets/a83b907a-9ccb-46d9-80c2-6e8aac846789" width="240px"/> |
 | <p align="center">[@hhongye](https://github.com/hhongye)</p> | <p align="center">[@dooollee](https://github.com/dooollee)</p> | <p align="center">[@Jinseob92](https://github.com/Jinseob92)</p> | <p align="center">[@minixzip](https://github.com/minixzip)</p> |
 
 </div>
