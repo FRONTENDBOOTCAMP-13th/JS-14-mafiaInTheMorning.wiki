@@ -67,6 +67,32 @@
 
 ### 💎 [컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC-%7C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+### 🔗 디렉터리 구조
+
+```
+<JS-14-mafiaInTheMorning>
+├── 📁 public/
+├── 📁 src/
+│   ├── 📁 assets/
+│   ├── 📁 pages/
+│   │   ├── 📄 server-page.html
+│   │   ├── 📄 chatlist-page.html
+│   │   ├── 📄 chatting-page.html
+│   │   └── 📄 result.html
+│   ├── 📁 js/
+│   │   └── 🧾 *.ts
+│   ├── 🎨 style.css
+│   └── 🧠 main.ts
+├── 📄 index.html
+├── 📄 .gitignore
+├── 📦 package.json
+├── 📦 package-lock.json
+├── ⚙️ tsconfig.json
+├── ⚙️ vite.config.js
+├── 📝 README.md
+└── 🧪 test.md
+```
+
 ### 🌠 [회의록]()
 ----
 
