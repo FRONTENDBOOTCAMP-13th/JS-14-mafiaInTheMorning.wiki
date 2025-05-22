@@ -70,4 +70,4 @@
 ### 🌠 [회의록]()
 ----
 
-### ⭐️ [프로젝트 후기](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning.wiki.git)
+### ⭐️ [프로젝트 후기](https://github.com/FRONTENDBOOTCAMP-13th/JS-14-mafiaInTheMorning/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9B%84%EA%B8%B0)
